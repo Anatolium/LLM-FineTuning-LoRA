@@ -24,6 +24,8 @@ ENV/
 
 # Hugging Face / модели
 models/
+*.safetensors
+!lora_model_qwen_v3/**/*.safetensors
 *.pt
 *.pth
 *.ckpt
