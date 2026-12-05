@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# PyCharm / IDE
+.idea/
+*.iml
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hugging Face / модели
+models/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.msgpack
+*.locks/
+
+# Логи и временные файлы
+*.log
+logs/
+runs/
+tmp/
+temp/
+
+# LoRA-адаптеры: оставляем только финальный v3
+lora_model_qwen/
+lora_model_qwen_v2/
+lora_model_qwen_v4/
+lora_model_qwen_v3/checkpoint-*/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Прочее
+*.zip
+*.tar.gz
+.env
+.env.*
